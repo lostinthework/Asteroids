@@ -3,7 +3,7 @@
 by Sam Esplin, Aiden Henrie, and Hyun Lee
 
 Wandering through space, in your trusty pixelated spacecraft, you stumble upon an unfortunate obstacle.
-Peering out your window, you see an asteroid at least 3 times the size of your miniscule metal vehicle.
+Peering out your window, you see an asteroid at least 3 times the size of your miniscule metal vehicle hurl past faster than you'd like to think about.
 Your first thought: Indescribable terror.
 Your Second thought: Boy I'm glad I took an optimal control course in my undergraduate math program.
 
